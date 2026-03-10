@@ -61,7 +61,7 @@ The dataset used in this project contains water quality metrics for various wate
 ## Methodology
 
 ### Data Preprocessing
-- **Handling Missing Values:** Missing values in the dataset were imputed using the median value for each feature.
+- **Handling Missing Values:** 
 - **Outlier Treatment:** Outliers were capped using the Interquartile Range (IQR) method.
 - **Balancing the Dataset:** The dataset was initially imbalanced, with 61% non-potable and 39% potable samples. SMOTE (Synthetic Minority Oversampling Technique) was applied to balance the classes.
 - **Feature Scaling:** Features were standardized using `StandardScaler` to ensure uniformity in scale.
@@ -103,14 +103,5 @@ The dataset used in this project contains water quality metrics for various wate
 - The dataset was initially imbalanced, with 61% non-potable and 39% potable samples. SMOTE was applied to balance the classes.
 - KNN outperformed Decision Trees, likely due to the low correlation between features, which KNN handles better.
 - Feature importance analysis revealed that **pH**, **Hardness**, and **Solids** were the most influential features in predicting water potability.
-
----
-
-## Future Work
-
-- **Experiment with Advanced Algorithms:** Explore more advanced models like Random Forest, Gradient Boosting, or Neural Networks.
-- **Collect More Data:** Gather additional data, especially for the minority class (potable water), to improve model performance.
-- **Include Additional Features:** Incorporate features like geographical location, temperature, and seasonal variations to capture more context.
-- **Deploy the Model:** Develop a web application or API for real-time water quality monitoring.
 
 ---
